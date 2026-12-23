@@ -16,3 +16,4 @@ build/
 *.local
 .env
 secrets.*
+.ark_key

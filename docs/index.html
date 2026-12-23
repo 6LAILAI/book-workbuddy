@@ -3,32 +3,282 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WorkBuddy 实战手册 · 配套资源</title>
+<title>目录 · WorkBuddy 实战手册 · 企业版</title>
 <style>
- body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:780px;margin:52px auto;padding:0 20px;color:#1f2329;line-height:1.75}
- h1{font-size:30px;margin-bottom:6px}
- .tag{color:#8a6d3b;font-weight:600;margin-bottom:24px}
- p.desc{color:#444}
- .card{border:1px solid #ececec;border-radius:12px;padding:18px 20px;margin:22px 0;background:#fafafa}
- .card strong{display:block;margin-bottom:8px}
- ul{margin:6px 0 0;padding-left:20px}
- li{margin:4px 0}
- a{color:#2f6fed;text-decoration:none}
- a:hover{text-decoration:underline}
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #FFFCF7; color: #2B2620;
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  font-size: 16px; line-height: 1.8;
+}
+.wrap { max-width: 900px; margin: 0 auto; padding: 56px 24px 80px; }
+.kicker { font-size: 13px; font-weight: 700; color: #B8702F; letter-spacing: .08em; }
+h1 { font-size: 34px; line-height: 1.35; margin: 12px 0 10px; }
+.lead { color: #7A7065; font-size: 15px; margin: 0 0 28px; }
+.stats { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 44px; }
+.stat { background: #F7EBDC; border-radius: 12px; padding: 12px 20px; min-width: 120px; }
+.stat b { display: block; font-size: 22px; color: #B8702F; line-height: 1.3; }
+.stat span { font-size: 12px; color: #7A7065; }
+.group { margin: 0 0 42px; }
+.group-head { display: flex; align-items: baseline; gap: 14px;
+  border-bottom: 2px solid #B8702F; padding-bottom: 10px; margin-bottom: 20px; }
+.group-head h2 { font-size: 21px; margin: 0; }
+.group-head .range { font-size: 13px; color: #B8702F; font-weight: 700; }
+.group-head .desc { font-size: 13px; color: #7A7065; }
+.chapter { border: 1px solid #E7DFD2; border-radius: 14px; padding: 20px 22px;
+  margin: 0 0 14px; background: #FFFFFF; }
+.chapter:hover { border-color: #B8702F; }
+.ch-top { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.num { font-size: 13px; font-weight: 700; color: #B8702F;
+  background: #F7EBDC; border-radius: 8px; padding: 3px 10px; white-space: nowrap; }
+.ch-top a { font-size: 19px; font-weight: 700; color: #2B2620;
+  text-decoration: none; flex: 1; min-width: 240px; }
+.ch-top a:hover { color: #B8702F; }
+.meta { font-size: 12px; color: #7A7065; white-space: nowrap; }
+.summary { margin: 10px 0 0; font-size: 14px; color: #4A4238; }
+.links { margin-top: 12px; font-size: 13px; }
+.links a { color: #B8702F; text-decoration: none; margin-right: 18px; }
+.links a:hover { text-decoration: underline; }
+details { margin-top: 12px; }
+summary { cursor: pointer; font-size: 12.5px; color: #7A7065; user-select: none; }
+summary:hover { color: #B8702F; }
+.toc { margin: 10px 0 0; padding-left: 20px; font-size: 13px; color: #4A4238; }
+.toc li { margin: 3px 0; }
+.pending { background: #FBF6EE; border: 1px dashed #E7DFD2; border-radius: 14px;
+  padding: 20px 22px; margin-bottom: 32px; }
+.pending h2 { font-size: 19px; margin: 0 0 8px; }
+.pending p { font-size: 13.5px; color: #7A7065; margin: 0; }
+.note { border-top: 1px solid #E7DFD2; margin-top: 40px; padding-top: 20px;
+  font-size: 13px; color: #7A7065; }
+.note a { color: #B8702F; text-decoration: none; }
+.note code { background: #F1EAE0; border-radius: 4px; padding: 1px 6px; }
+@media (max-width: 600px) {
+  .wrap { padding: 32px 16px 60px; }
+  h1 { font-size: 27px; }
+  .ch-top a { min-width: 100%; }
+}
 </style>
 </head>
 <body>
-<h1>《WorkBuddy 实战手册》</h1>
-<p class="tag">企业版 + 个人版双主线，GitHub 持续连载</p>
-<p class="desc">面向个人与企业用户的 WorkBuddy 实战书：企业版讲组织落地，个人版讲四大生活场景的 AI 工作系统。</p>
-<div class="card">
- <strong>配套资源目录</strong>
- <ul>
-  <li><b>code/</b> — 示例代码与可运行项目</li>
-  <li><b>prompts/</b> — 提示词模板与指令集</li>
-  <li><b>assets/</b> — 图片素材、表格、附件</li>
- </ul>
+<div class="wrap">
+ <div class="kicker">WORKBUDDY 实战手册 · 企业版</div>
+ <h1>全书目录</h1>
+ <p class="lead">从部门提效到组织智能 · 作者：来来（6LAILAI）· 全 12 章初稿</p>
+ <div class="stats">
+ <div class="stat"><b>12</b><span>章 · 全稿初版</span></div>
+ <div class="stat"><b>7.8 万字</b><span>正文总量</span></div>
+ <div class="stat"><b>63</b><span>张配图（含章首插图）</span></div>
+ <div class="stat"><b>3</b><span>大模块</span></div>
+ <div class="stat"><b>12</b><span>个在线阅读页</span></div>
 </div>
-<p>完整说明、章节目录与勘误请见 <a href="../README.md">README</a>。内容持续更新中。</p>
+ <section class="group">
+ <div class="group-head"><h2>认知与准备</h2>
+  <span class="range">第 1–4 章</span><span class="desc">先把「为什么」和「怎么管」想透，再动手</span></div>
+ <article class="chapter">
+ <div class="ch-top">
+  <span class="num">第 1 章</span>
+  <a href="./chapter-01.html">第 1 章 企业为什么需要 AI 智能体</a>
+  <span class="meta">63 百字 · 9 图</span>
+ </div>
+ <p class="summary">从行政小林的周一早晨算起：隐性执行成本、三次误判、四个「可」，以及第一件活怎么挑。</p>
+ <div class="links">
+  <a href="./chapter-01.html">在线阅读 →</a>
+  <a href="../chapters/01-why-enterprise-needs-agent.md">Markdown 源文件</a>
+ </div>
+ <details><summary>本章小节（8 节）▾</summary>
+  <ul class="toc"><li>1.1 一笔算不清的账：隐性执行成本</li><li>1.2 三次误判：为什么「再买个工具」没用</li><li>1.3 企业要的不是「聪明」，是「可控的执行力」</li><li>1.4 先交哪件事：候选任务的四道筛子</li><li>1.5 为什么是 WorkBuddy（企业视角）</li><li>1.6 本章小结</li><li>动手练习</li><li>本章术语</li></ul>
+ </details>
+</article><article class="chapter">
+ <div class="ch-top">
+  <span class="num">第 2 章</span>
+  <a href="./chapter-02.html">第 2 章 认知对齐：Agent 不是聊天机器人</a>
+  <span class="meta">102 百字 · 6 图</span>
+ </div>
+ <p class="summary">三个认知错位、Agent 的三层结构、能力光谱、人机分工线，外加十问十答 FAQ。</p>
+ <div class="links">
+  <a href="./chapter-02.html">在线阅读 →</a>
+  <a href="../chapters/02-agent-is-not-chatbot.md">Markdown 源文件</a>
+ </div>
+ <details><summary>本章小节（10 节）▾</summary>
+  <ul class="toc"><li>2.1 三个错位：把新物种装进旧笼子</li><li>2.2 Agent 的本质：会自己干活的数字同事</li><li>2.3 能力光谱：Agent 和它的四个「近亲」</li><li>2.4 从「说」到「做完」：六个环节，人在哪下车</li><li>2.5 什么时候该用 Agent：一张决策树</li><li>2.6 组织里的三种人：期待要分别校准</li><li>2.7 十问十答：把最常见的疑问一次说透</li><li>2.8 小结</li><li>动手练习（10 分钟）</li><li>本章术语</li></ul>
+ </details>
+</article><article class="chapter">
+ <div class="ch-top">
+  <span class="num">第 3 章</span>
+  <a href="./chapter-03.html">第 3 章 部署与架构：把 AI 接进你的企业</a>
+  <span class="meta">58 百字 · 6 图</span>
+ </div>
+ <p class="summary">采购还是自建、三条数据通道、权限三层、连接器与 MCP、90 天落地路线图。</p>
+ <div class="links">
+  <a href="./chapter-03.html">在线阅读 →</a>
+  <a href="../chapters/03-deployment-and-architecture.md">Markdown 源文件</a>
+ </div>
+ <details><summary>本章小节（10 节）▾</summary>
+  <ul class="toc"><li>3.1 动手前先答三个问题</li><li>3.2 采购还是自建：面粉与面包的账</li><li>3.3 部署形态：数据在哪，架构就在哪</li><li>3.4 账号、权限与身份：管住「它以谁的名义干活」</li><li>3.5 连接器与 MCP：把企业的系统挂到 Agent 手上</li><li>3.6 90 天落地路线图</li><li>3.7 部署翻车点 Top 5</li><li>3.8 小结</li><li>动手练习（15 分钟）</li><li>本章术语</li></ul>
+ </details>
+</article><article class="chapter">
+ <div class="ch-top">
+  <span class="num">第 4 章</span>
+  <a href="./chapter-04.html">第 4 章 安全与合规：让 AI 在企业里「放心用」</a>
+  <span class="meta">42 百字 · 5 图</span>
+ </div>
+ <p class="summary">数据四级分级、权限治理三道关、内容安全防线，以及 12 条上线自查表。</p>
+ <div class="links">
+  <a href="./chapter-04.html">在线阅读 →</a>
+  <a href="../chapters/04-security-and-compliance.md">Markdown 源文件</a>
+ </div>
+ <details><summary>本章小节（9 节）▾</summary>
+  <ul class="toc"><li>4.1 三个真问题：别防错对象</li><li>4.2 数据分级：什么数据、走什么路</li><li>4.3 权限治理：三道关</li><li>4.4 内容安全：幻觉、注入与误导</li><li>4.5 审计与留痕：出了事，三分钟定位</li><li>4.6 安全合规自查表（12 条）</li><li>4.7 小结</li><li>动手练习（15 分钟）</li><li>本章术语</li></ul>
+ </details>
+</article>
+</section><section class="group">
+ <div class="group-head"><h2>场景落地</h2>
+  <span class="range">第 5–9 章</span><span class="desc">一个部门一个部门，把方法变成产能</span></div>
+ <article class="chapter">
+ <div class="ch-top">
+  <span class="num">第 5 章</span>
+  <a href="./chapter-05.html">第 5 章 行政与办公中枢</a>
+  <span class="meta">109 百字 · 8 图</span>
+ </div>
+ <p class="summary">任务地图、会议三段九步、模板资产，和一份可直接抄的任务说明书。</p>
+ <div class="links">
+  <a href="./chapter-05.html">在线阅读 →</a>
+  <a href="../chapters/05-admin-office-hub.md">Markdown 源文件</a>
+ </div>
+ <details><summary>本章小节（10 节）▾</summary>
+  <ul class="toc"><li>5.1 行政任务地图：四类活，一张图</li><li>5.2 会议全流程：三个智能体任务</li><li>5.3 文档中枢：模板在，效率才在</li><li>5.4 汇总场景：把小林的任务说明书写出来</li><li>5.5 协调类：零碎活的正确打开方式</li><li>5.6 从任务到制度：行政中心的能力沉淀</li><li>5.7 实操闭环：从零配置到跑通「12 个部门周报汇总」</li><li>5.8 小结</li><li>动手练习（20 分钟）</li><li>本章术语</li></ul>
+ </details>
+</article><article class="chapter">
+ <div class="ch-top">
+  <span class="num">第 6 章</span>
+  <a href="./chapter-06.html">第 6 章 HR 与组织赋能</a>
+  <span class="meta">58 百字 · 4 图</span>
+ </div>
+ <p class="summary">绿灯 / 黄灯 / 红灯三级任务分级、简历初筛、入职流水线、政策问答三层路由。</p>
+ <div class="links">
+  <a href="./chapter-06.html">在线阅读 →</a>
+  <a href="../chapters/06-hr-and-org.md">Markdown 源文件</a>
+ </div>
+ <details><summary>本章小节（9 节）▾</summary>
+  <ul class="toc"><li>6.1 HR 任务地图：先分清「能交」与「绝不能交」</li><li>6.2 简历初筛：AI 划重点，人做判断</li><li>6.3 入职流程：把 40 分钟的重复劳动变成一条流水线</li><li>6.4 员工服务台：答得快，更要答得对</li><li>6.5 培训与组织发展：AI 当教练，不当裁判</li><li>6.6 实操闭环：用 WorkBuddy 把「新人入职总漏项」解决掉</li><li>6.7 小结</li><li>动手练习（15 分钟）</li><li>本章术语</li></ul>
+ </details>
+</article><article class="chapter">
+ <div class="ch-top">
+  <span class="num">第 7 章</span>
+  <a href="./chapter-07.html">第 7 章 财务与业财协同</a>
+  <span class="meta">54 百字 · 4 图</span>
+ </div>
+ <p class="summary">审单三层、三单对账、口径字典与业财协同——分工线画得最靠前的部门。</p>
+ <div class="links">
+  <a href="./chapter-07.html">在线阅读 →</a>
+  <a href="../chapters/07-finance-and-biz.md">Markdown 源文件</a>
+ </div>
+ <details><summary>本章小节（9 节）▾</summary>
+  <ul class="toc"><li>7.1 财务任务地图：三高一稳</li><li>7.2 单据审核：AI 划疑点，人做裁决</li><li>7.3 三单对账：把「跨系统搬运」连根拔掉</li><li>7.4 报表编制：口径是资产，模板是杠杆</li><li>7.5 业财协同：从「月底要数」到「随时可问」</li><li>7.6 实操闭环：用 WorkBuddy 把「发票审单与台账」解决掉</li><li>7.7 小结</li><li>动手练习（15 分钟）</li><li>本章术语</li></ul>
+ </details>
+</article><article class="chapter">
+ <div class="ch-top">
+  <span class="num">第 8 章</span>
+  <a href="./chapter-08.html">第 8 章 销售、客服与市场增长</a>
+  <span class="meta">55 百字 · 5 图</span>
+ </div>
+ <p class="summary">销售备战包、客服三层路由、内容生产流水线，和增长场景的真账 ROI。</p>
+ <div class="links">
+  <a href="./chapter-08.html">在线阅读 →</a>
+  <a href="../chapters/08-sales-cs-growth.md">Markdown 源文件</a>
+ </div>
+ <details><summary>本章小节（9 节）▾</summary>
+  <ul class="toc"><li>8.1 销售赋能：把 2.5 小时还给卖东西</li><li>8.2 客服：分层路由，把 80% 重复问掉</li><li>8.3 市场：内容生产流水线</li><li>8.4 「AI 见客户」的边界：三条铁律</li><li>8.5 增长场景的 ROI：别算虚账</li><li>8.6 实操闭环：用 WorkBuddy 把「裸奔进客户会议室」解决掉</li><li>8.7 小结</li><li>动手练习（15 分钟）</li><li>本章术语</li></ul>
+ </details>
+</article><article class="chapter">
+ <div class="ch-top">
+  <span class="num">第 9 章</span>
+  <a href="./chapter-09.html">第 9 章 研发与法务等高专业度场景</a>
+  <span class="meta">52 百字 · 4 图</span>
+ </div>
+ <p class="summary">攻周边不攻内核、AI 立靶人开枪、经验沉淀知识库——高专业度场景心法。</p>
+ <div class="links">
+  <a href="./chapter-09.html">在线阅读 →</a>
+  <a href="../chapters/09-rd-legal.md">Markdown 源文件</a>
+ </div>
+ <details><summary>本章小节（7 节）▾</summary>
+  <ul class="toc"><li>9.1 研发：代码之外的四块阵地</li><li>9.2 法务：快十倍，但不担责任</li><li>9.3 高专业度场景的通用心法</li><li>9.4 实操闭环：用 WorkBuddy 把「60 页合同审不动」解决掉</li><li>9.5 场景模块小结（第 5–9 章）</li><li>动手练习（15 分钟）</li><li>本章术语</li></ul>
+ </details>
+</article>
+</section><section class="group">
+ <div class="group-head"><h2>组织与规模化</h2>
+  <span class="range">第 10–12 章</span><span class="desc">把散点连成网络，让组织真正用起来</span></div>
+ <article class="chapter">
+ <div class="ch-top">
+  <span class="num">第 10 章</span>
+  <a href="./chapter-10.html">第 10 章 工作流编排：把部门 SOP 变成智能体</a>
+  <span class="meta">58 百字 · 4 图</span>
+ </div>
+ <p class="summary">编排时机三看、SOP 四步转化、三种编排形态，终点是技能资产。</p>
+ <div class="links">
+  <a href="./chapter-10.html">在线阅读 →</a>
+  <a href="../chapters/10-workflow-orchestration.md">Markdown 源文件</a>
+ </div>
+ <details><summary>本章小节（9 节）▾</summary>
+  <ul class="toc"><li>10.1 编排的时机：先散点，后连线</li><li>10.2 SOP 到智能体流程的四步转化法</li><li>10.3 编排的三种形态：按例外密度选</li><li>10.4 防坑：流程复杂度失控</li><li>10.5 从流程到「技能资产」</li><li>10.6 实操闭环：用 WorkBuddy 把「月度对账段段靠人接力」解决掉</li><li>10.7 小结</li><li>动手练习（20 分钟）</li><li>本章术语</li></ul>
+ </details>
+</article><article class="chapter">
+ <div class="ch-top">
+  <span class="num">第 11 章</span>
+  <a href="./chapter-11.html">第 11 章 多智能体协作与组织智能</a>
+  <span class="meta">59 百字 · 4 图</span>
+ </div>
+ <p class="summary">三种协作结构、团队制四设计点、三道冷静闸门，以及组织智能三层。</p>
+ <div class="links">
+  <a href="./chapter-11.html">在线阅读 →</a>
+  <a href="../chapters/11-multi-agent-org.md">Markdown 源文件</a>
+ </div>
+ <details><summary>本章小节（8 节）▾</summary>
+  <ul class="toc"><li>11.1 三种协作结构：流水线、专家组、团队制</li><li>11.2 搭一个团队制协作：经营分析材料的项目组</li><li>11.3 多智能体的适用边界：别为了酷而上</li><li>11.4 组织智能：协作网络的沉淀物</li><li>11.5 实操闭环：用 WorkBuddy 把「季度经营分析四条线熬夜」解决掉</li><li>11.6 小结</li><li>动手练习（20 分钟）</li><li>本章术语</li></ul>
+ </details>
+</article><article class="chapter">
+ <div class="ch-top">
+  <span class="num">第 12 章</span>
+  <a href="./chapter-12.html">第 12 章 变革管理：让组织真正用起来</a>
+  <span class="meta">62 百字 · 4 图</span>
+ </div>
+ <p class="summary">三种死法、推广三步、让人真用的四个抓手，和 ROI 三段账。</p>
+ <div class="links">
+  <a href="./chapter-12.html">在线阅读 →</a>
+  <a href="../chapters/12-change-management.md">Markdown 源文件</a>
+ </div>
+ <details><summary>本章小节（8 节）▾</summary>
+  <ul class="toc"><li>12.1 病根诊断：三种死法</li><li>12.2 推广路线：从试点到全公司</li><li>12.3 让人真用的四个抓手</li><li>12.4 ROI 与预算：算账的艺术</li><li>12.5 实操闭环：用 WorkBuddy 把「AI 提效说不清、预算续不上」解决掉</li><li>12.6 全书收官：回到第 1 章的三个问题</li><li>12.7 动手练习（15 分钟）</li><li>本章术语</li></ul>
+ </details>
+</article>
+</section>
+ <section class="group">
+ <div class="group-head"><h2>配套实操手册</h2>
+  <span class="range">第 5 章</span>
+  <span class="desc">正文 5.7 已含完整步骤与截图，此处为可打印版</span></div>
+ <article class="chapter">
+  <div class="ch-top"><span class="num">GUIDE 05</span>
+   <a href="./guide-05.html">实操手册 05｜从零配置到跑通：12 个部门周报汇总</a>
+   <span class="meta">13 节 · 4 图 · 可复现</span></div>
+  <p class="summary">第 5 章正文 5.7 已完整收录（6 条指令 + 3 张真实截图 + 可复现命令）；配套脚本用 11 份示意周报真跑出
+   《管理层周简报》《待核清单》与运行日志，全程 0 额度消耗。</p>
+  <div class="links"><a href="./guide-05.html">打开手册 →</a>
+   <a href="../guides/05-weekly-report-from-zero.md">Markdown 源文件</a></div>
+  <details><summary>手册小节（13 节）▾</summary>
+   <ul class="toc"><li>0. 先说清楚证据边界（这份手册的诚实声明）</li><li>1. 做完你会拿到什么</li><li>2. 准备清单（5 分钟）</li><li>3. 六步路线图</li><li>4. 步骤 1｜建立口径（最关键的一步）</li><li>5. 步骤 2｜授权连接器（最小权限）</li><li>6. 步骤 3｜设置自动化</li><li>7. 步骤 4｜跑第一轮，并离线验证逻辑</li><li>8. 步骤 5｜人工复核（分工线在这一步）</li><li>9. 步骤 6｜分发、归档与度量</li><li>10. 常见失败与排查</li><li>11. 从示意数据换成真实数据的迁移清单</li><li>12. 可复现性说明</li></ul></details>
+ </article>
+</section>
+ <div class="pending">
+  <h2>个人版（副线 · 规划中）</h2>
+  <p>以「工作 / 学习 / 创作 / 生活」四大场景组织的 12 章 + 附录，企业版完稿后开启连载。</p>
+ </div>
+ <div class="note">
+  <p><b>目录在哪看：</b>这一页就是可点击的在线目录（也是 GitHub Pages 首页）；仓库里的纯文本目录在
+  <a href="../README.md">README.md</a>；每章阅读页顶部都有「返回目录 / 上一章 / 下一章」导航。</p>
+  <p>本页由 <code>code/build_catalog.py</code> 自动读取 <code>chapters/*.md</code> 生成，
+  章节增减后重跑一次即可，不用手工维护清单。</p>
+ </div>
+</div>
 </body>
 </html>
